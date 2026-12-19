@@ -9,7 +9,7 @@ Self-taught, building real projects with clean code, PEP8 and good structure.
 - Git & GitHub - 1 project = 1 repo = 1 env
 
 ### 🎯 Right now
-Building my first Pygame project: Snake, with full comments and professional structure.
+Building small Pygame games with clean structure: Snake and Breakout shipped, more coming.
 
 ### 📍
 Lima, Peru
